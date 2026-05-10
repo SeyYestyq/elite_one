@@ -1,0 +1,62 @@
+:root {
+  --bg-primary: #f0f9ff;
+  --bg-secondary: #e0f2fe;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --card-bg: #ffffff;
+  --accent: #0d9488;
+  --accent-dark: #0f766e;
+  --gradient-start: #0c0c0c;
+  --gradient-end: #06b6d4;
+}
+
+.dark {
+  --bg-primary: #0c0c0c;
+  --bg-secondary: #0f172a;
+  --text-primary: #f0f9ff;
+  --text-secondary: #94a3b8;
+  --card-bg: #1e293b;
+  --accent: #14b8a6;
+  --accent-dark: #0d9488;
+  --gradient-start: #020617;
+  --gradient-end: #0e7490;
+}
+
+.app {
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  transition: background 0.5s ease;
+}
+
+.themeButton {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: 1000;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.themeButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 480px) {
+  .themeButton {
+    padding: 8px 14px;
+    font-size: 0.75rem;
+    top: 10px;
+    right: 10px;
+  }
+}
